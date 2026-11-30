@@ -119,6 +119,7 @@ select:focus-visible {
 
 #word {
     display: block;
+    font-family: Arial, sans-serif;
     font-size: clamp(28px, 8vw, 60px);
     line-height: 1.2;
     overflow-wrap: anywhere;
