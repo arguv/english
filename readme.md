@@ -3,7 +3,7 @@ https://arguv.github.io/english/
 Local server:
 
 ```sh
-npx serve
+python3 -m http.server 8000
 ```
 
 `serve` reads `serve.json` and sends `Cache-Control: no-store`,

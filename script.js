@@ -1,5 +1,6 @@
 const card = document.getElementById("card");
 const wordEl = document.getElementById("word");
+const partOfSpeechEl = document.getElementById("part-of-speech");
 const progressEl = document.getElementById("progress");
 const starCountEl = document.getElementById("star-count");
 const learningActions = document.getElementById("learning-actions");
@@ -181,6 +182,7 @@ function buildSession() {
     updateStarCount();
     learningActions.hidden = true;
     wordEl.textContent = total ? "👋 Tap or press SPACE" : "No entries in this category yet.";
+    updatePartOfSpeech("");
     card.disabled = total === 0;
     card.setAttribute("aria-disabled", String(total === 0));
 
@@ -209,6 +211,11 @@ function animateWord() {
     wordEl.classList.remove("animate");
     void wordEl.offsetWidth;
     wordEl.classList.add("animate");
+}
+
+function updatePartOfSpeech(part) {
+    partOfSpeechEl.textContent = typeof part === "string" && part.trim() ? part : "";
+    partOfSpeechEl.hidden = !partOfSpeechEl.textContent;
 }
 
 // Next word
@@ -245,6 +252,7 @@ function nextWord() {
         currentWord = "";
         currentWordObj = null;
         wordEl.textContent = "🎉 Finished!";
+        updatePartOfSpeech("");
         card.setAttribute("aria-disabled", "true");
         learningActions.hidden = true;
         setSpeechControls(false);
@@ -266,6 +274,7 @@ function nextWord() {
     currentWord = currentWordObj.text;
 
     wordEl.textContent = currentWord;
+    updatePartOfSpeech(currentWordObj.part);
     card.setAttribute("aria-disabled", "true");
     animateWord();
     learningActions.hidden = false;

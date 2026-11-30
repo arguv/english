@@ -92,6 +92,7 @@ select:focus-visible {
 
 /* CARD */
 .card {
+    position: relative;
     border: none;
     font: inherit;
     background: white;
@@ -126,6 +127,26 @@ select:focus-visible {
 
 #word.animate {
     animation: pop 0.6s ease forwards;
+}
+
+#part-of-speech {
+    position: absolute;
+    top: clamp(8px, 2vw, 14px);
+    right: clamp(10px, 3vw, 18px);
+    max-width: calc(100% - 36px);
+    padding: 4px 9px;
+    border-radius: 999px;
+    background: #edf3ff;
+    color: #555;
+    font-size: clamp(12px, 3vw, 16px);
+    line-height: 1.2;
+    font-weight: 700;
+    text-transform: lowercase;
+    overflow-wrap: anywhere;
+}
+
+#part-of-speech[hidden] {
+    display: none;
 }
 
 /* FOOTER */
