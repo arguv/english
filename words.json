@@ -77,6 +77,9 @@
     { "text": "learn", "count": 1, "category": ["2","10"], "type": "2", "image": false },
     { "text": "match", "count": 1, "category": ["2","10"], "type": "2", "image": false },
     { "text": "wear", "count": 1, "category": ["2","10"], "type": "2", "image": false },
+    { "text": "know", "count": 1, "category": ["2","10"], "type": "2", "image": false },
+    { "text": "understand", "count": 1, "category": ["2","10"], "type": "2", "image": false },
+    { "text": "want", "count": 1, "category": ["2","10"], "type": "2", "image": false },
 
     { "text": "arms", "count": 1, "category": ["2","13"], "type": "2", "image": true },
     { "text": "ears", "count": 1, "category": ["2","13"], "type": "2", "image": true },
